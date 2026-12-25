@@ -1,6 +1,6 @@
 # Trap catches of the HestiaCP kit, published by webserver.alexanderperlaza.com
-# Made 2026-12-25 18:41 UTC: 3943 addresses
-# Caught by the publisher's traps: 3943 (SSH decoy 1926, decoy web paths 1922, bait logins 50, tripwire ports 33, mail traps 12).
+# Made 2026-12-25 19:41 UTC: 3944 addresses
+# Caught by the publisher's traps: 3944 (SSH decoy 1926, decoy web paths 1923, bait logins 50, tripwire ports 33, mail traps 12).
 # Caught by 3 or more of the kit's servers, each in another network: 0.
 # Nobody with a reason to be there touches a trap. One address per line.
 1.1.220.166
@@ -2158,6 +2158,7 @@
 104.248.117.56
 104.248.131.175
 104.248.144.236
+104.248.165.47
 104.248.171.37
 104.248.239.44
 104.250.165.24
