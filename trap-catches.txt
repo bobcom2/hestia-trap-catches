@@ -1,5 +1,5 @@
 # Trap catches of the HestiaCP kit, published by webserver.alexanderperlaza.com
-# Made 2026-12-26 18:41 UTC: 4015 addresses
+# Made 2026-12-26 19:41 UTC: 4015 addresses
 # Caught by the publisher's traps: 4015 (SSH decoy 1926, decoy web paths 1954, bait logins 90, tripwire ports 33, mail traps 12).
 # Caught by 3 or more of the kit's servers, each in another network: 0.
 # Nobody with a reason to be there touches a trap. One address per line.
@@ -1165,7 +1165,6 @@
 43.155.152.81
 43.156.52.34
 43.156.121.212
-43.156.162.180
 43.156.208.134
 43.156.216.73
 43.157.53.224
@@ -3397,7 +3396,6 @@
 195.72.187.82
 195.133.204.159
 195.158.14.232
-195.178.110.10
 195.178.110.22
 195.178.110.101
 195.178.110.106
@@ -3847,6 +3845,7 @@
 2404:c0:a702:7902:cc0a:7da2:409f:f3d8
 2404:7c80:55:b5d0:90ad:5159:7f85:ad9a
 2404:7c80:56:6c12:e8e6:5a93:9f0c:9a84
+2405:201:300a:50a5:bd41:db03:ebd6:2754
 2405:201:4014:d136:55a2:6b51:c6b2:bc97
 2405:201:5c1e:3009:8ae:2015:7a91:67a2
 2405:201:5c1e:3009:1853:9dce:9fd3:d281
@@ -4000,6 +3999,7 @@
 2600:3c0d::2000:4dff:fe64:8ae4
 2604:a880:800:14:0:4:12de:1000
 2604:a880:800:14:0:4:1315:4000
+2604:a880:800:14:0:4:1a2c:e000
 2605:59ca:82d6:5208:ed9e:47ec:8ab0:3c69
 2605:6440:2002:1009:9f35:935e:d8fc:4ee6
 2800:370:ca:6b30:216d:9511:97f7:29f8
