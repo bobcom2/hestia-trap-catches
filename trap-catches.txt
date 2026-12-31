@@ -1,6 +1,6 @@
 # Trap catches of the HestiaCP kit, published by webserver.alexanderperlaza.com
-# Made 2026-12-31 20:41 UTC: 5605 addresses
-# Caught by the publisher's traps: 5605 (SSH decoy 2969, decoy web paths 2476, bait logins 100, tripwire ports 48, mail traps 12).
+# Made 2026-12-31 21:41 UTC: 5611 addresses
+# Caught by the publisher's traps: 5611 (SSH decoy 2974, decoy web paths 2477, bait logins 100, tripwire ports 48, mail traps 12).
 # Caught by 3 or more of the kit's servers, each in another network: 0.
 # Nobody with a reason to be there touches a trap. One address per line.
 1.1.220.166
@@ -52,6 +52,7 @@
 5.238.54.143
 5.252.96.184
 8.129.2.161
+8.130.31.250
 8.130.75.147
 8.130.77.89
 8.130.166.251
@@ -145,6 +146,7 @@
 8.219.92.99
 8.219.93.138
 8.219.94.137
+8.219.94.184
 8.219.106.163
 8.219.107.28
 8.219.108.44
@@ -2196,6 +2198,7 @@
 47.245.98.146
 47.245.99.4
 47.245.100.3
+47.245.101.131
 47.245.101.182
 47.245.107.202
 47.245.111.57
@@ -2331,6 +2334,7 @@
 50.6.207.165
 50.6.241.10
 50.7.127.5
+50.114.172.204
 50.188.204.213
 50.212.27.150
 50.217.40.11
@@ -4038,6 +4042,7 @@
 154.84.216.144
 154.120.184.68
 154.144.225.226
+154.160.0.228
 154.192.22.175
 155.2.212.188
 155.2.215.103
@@ -4208,6 +4213,7 @@
 165.227.145.45
 165.227.177.196
 165.232.45.66
+165.232.67.139
 165.232.102.43
 165.232.169.98
 166.62.41.13
